@@ -1,0 +1,301 @@
+transactionId,userId,accountId,categoryId,description,amount,type,date,notes,status
+1,1,1,1,Whole Foods Market,85.50,Expense,2025-12-15,Weekly groceries,Completed
+2,1,1,2,Electric Bill,125.00,Expense,2025-12-14,Monthly utilities,Completed
+3,1,1,3,Uber Ride,18.75,Expense,2025-12-14,Work commute,Completed
+4,1,1,4,Movie Tickets,28.00,Expense,2025-12-13,Cinema visit,Completed
+5,1,2,5,Salary Deposit,3500.00,Income,2025-12-01,Monthly salary,Completed
+6,2,3,6,Trader Joe's,62.30,Expense,2025-12-15,Groceries,Completed
+7,2,3,7,Rent Payment,1200.00,Expense,2025-12-05,Monthly rent,Completed
+8,2,4,8,Insurance Premium,85.00,Expense,2025-12-10,Health insurance,Completed
+9,2,4,9,Paycheck,2800.00,Income,2025-12-01,Bi-weekly pay,Completed
+10,3,5,10,Restaurant Bill,45.60,Expense,2025-12-15,Dinner out,Completed
+11,3,5,11,Shell Gas Station,52.00,Expense,2025-12-14,Fuel,Completed
+12,3,6,12,Netflix Subscription,15.99,Expense,2025-12-11,Monthly subscription,Completed
+13,3,6,13,Performance Bonus,500.00,Income,2025-12-10,Work bonus,Completed
+14,4,7,14,Costco,120.45,Expense,2025-12-15,Bulk groceries,Completed
+15,4,7,15,Verizon Bill,85.00,Expense,2025-12-12,Phone bill,Completed
+16,4,8,16,Planet Fitness,25.00,Expense,2025-12-01,Monthly membership,Completed
+17,4,8,17,Freelance Project,450.00,Income,2025-12-12,Client payment,Completed
+18,5,9,18,Kroger,78.99,Expense,2025-12-15,Weekly shopping,Completed
+19,5,9,19,Mortgage Payment,1500.00,Expense,2025-12-05,Home loan,Completed
+20,5,10,20,Gas Pump,45.00,Expense,2025-12-14,Fuel,Completed
+21,5,10,21,Salary,4200.00,Income,2025-12-01,Monthly salary,Completed
+22,6,11,22,Target,95.75,Expense,2025-12-14,Clothing,Completed
+23,6,11,23,Water Bill,45.00,Expense,2025-12-10,Water utilities,Completed
+24,6,12,24,Parking Meter,10.00,Expense,2025-12-15,Downtown parking,Completed
+25,6,12,25,Dividend Income,125.00,Income,2025-12-08,Investment return,Completed
+26,7,13,26,Office Max,65.30,Expense,2025-12-13,Supplies,Completed
+27,7,13,27,Commercial Rent,2500.00,Expense,2025-12-05,Business space,Completed
+28,7,13,28,Client Payment,1500.00,Income,2025-12-10,Project completion,Completed
+29,8,15,29,Safeway,88.50,Expense,2025-12-15,Groceries,Completed
+30,8,15,30,Electricity,140.00,Expense,2025-12-12,Power bill,Completed
+31,1,1,1,Safeway,72.00,Expense,2025-12-12,Groceries,Completed
+32,1,2,2,Gas Bill,95.00,Expense,2025-12-11,Heating,Completed
+33,1,1,3,Lyft Ride,22.50,Expense,2025-12-11,Commute,Completed
+34,1,1,4,Concert Tickets,120.00,Expense,2025-12-10,Entertainment,Completed
+35,2,3,6,Whole Foods,81.20,Expense,2025-12-12,Organic groceries,Completed
+36,2,3,7,Rent Deposit,100.00,Expense,2025-12-04,Rent advance,Completed
+37,2,4,8,Car Insurance,95.00,Expense,2025-12-09,Auto insurance,Completed
+38,2,4,9,Freelance Income,1200.00,Income,2025-12-08,Side project,Completed
+39,3,5,10,Thai Restaurant,38.75,Expense,2025-12-12,Lunch,Completed
+40,3,5,11,Chevron Station,55.00,Expense,2025-12-11,Fuel,Completed
+41,3,6,12,Hulu Subscription,14.99,Expense,2025-12-10,Streaming,Completed
+42,3,6,13,Work Bonus,750.00,Income,2025-12-05,Quarterly bonus,Completed
+43,4,7,14,Walmart,110.30,Expense,2025-12-12,Groceries,Completed
+44,4,7,15,Sprint Bill,70.00,Expense,2025-12-11,Phone,Completed
+45,4,8,16,Gym Membership,30.00,Expense,2025-12-01,Fitness,Completed
+46,4,8,17,Consulting Work,800.00,Income,2025-12-09,Client project,Completed
+47,5,9,18,Publix,92.45,Expense,2025-12-12,Weekly groceries,Completed
+48,5,9,19,Home Loan,1500.00,Expense,2025-12-04,Mortgage,Completed
+49,5,10,20,Shell Fuel,50.00,Expense,2025-12-11,Gas,Completed
+50,5,10,21,Salary,4200.00,Income,2025-11-01,Monthly salary,Completed
+51,6,11,22,Macy's,125.60,Expense,2025-12-11,Clothing,Completed
+52,6,11,23,City Water,50.00,Expense,2025-12-09,Water,Completed
+53,6,12,24,Parking,15.00,Expense,2025-12-12,Street parking,Completed
+54,6,12,25,Stock Dividend,200.00,Income,2025-12-07,Investment income,Completed
+55,7,13,26,Staples,55.00,Expense,2025-12-10,Office supplies,Completed
+56,7,13,27,Office Rent,2500.00,Expense,2025-12-04,Business rent,Completed
+57,7,13,28,Invoice Payment,2000.00,Income,2025-12-06,Client invoice,Completed
+58,8,15,29,Albertsons,76.80,Expense,2025-12-12,Groceries,Completed
+59,8,15,30,Gas Bill,120.00,Expense,2025-12-10,Utilities,Completed
+60,1,1,1,Trader Joe's,68.50,Expense,2025-12-09,Groceries,Completed
+61,1,2,2,Internet Bill,79.99,Expense,2025-12-08,ISP,Completed
+62,1,1,3,Taxi Cab,25.00,Expense,2025-12-08,Transportation,Completed
+63,1,1,4,Theater Show,85.00,Expense,2025-12-07,Entertainment,Completed
+64,2,3,6,Fresh Market,75.40,Expense,2025-12-09,Groceries,Completed
+65,2,3,7,Rent Payment,1200.00,Expense,2025-12-03,Monthly rent,Completed
+66,2,4,8,Dental Insurance,110.00,Expense,2025-12-08,Insurance,Completed
+67,2,4,9,Bonus Payment,1500.00,Income,2025-12-05,Performance bonus,Completed
+68,3,5,10,Pizza Hut,32.00,Expense,2025-12-09,Dinner,Completed
+69,3,5,11,Exxon Gas,48.00,Expense,2025-12-08,Fuel,Completed
+70,3,6,12,Disney+ Sub,13.99,Expense,2025-12-07,Streaming,Completed
+71,3,6,13,Annual Raise,300.00,Income,2025-12-03,Salary increase,Completed
+72,4,7,14,BJ's Wholesale,135.20,Expense,2025-12-09,Groceries,Completed
+73,4,7,15,AT&T Bill,75.00,Expense,2025-12-08,Phone,Completed
+74,4,8,16,Peloton,45.00,Expense,2025-12-01,Fitness,Completed
+75,4,8,17,Contract Work,1000.00,Income,2025-12-07,Freelance,Completed
+76,5,9,18,Harris Teeter,85.60,Expense,2025-12-09,Weekly shopping,Completed
+77,5,9,19,Mortgage,1500.00,Expense,2025-12-02,Home loan,Completed
+78,5,10,20,Speedway Gas,49.00,Expense,2025-12-08,Fuel,Completed
+79,5,10,21,Salary,4200.00,Income,2025-10-01,Monthly salary,Completed
+80,6,11,22,Nordstrom,145.75,Expense,2025-12-08,Shopping,Completed
+81,6,11,23,Water Supply,48.00,Expense,2025-12-08,Water bill,Completed
+82,6,12,24,Valet Parking,20.00,Expense,2025-12-09,Parking,Completed
+83,6,12,25,Bond Interest,75.00,Income,2025-12-06,Investment income,Completed
+84,7,13,26,Quill,48.50,Expense,2025-12-07,Supplies,Completed
+85,7,13,27,Commercial Space,2500.00,Expense,2025-12-03,Rent,Completed
+86,7,13,28,Project Fee,1800.00,Income,2025-12-05,Client work,Completed
+87,8,15,29,Vons,80.20,Expense,2025-12-09,Groceries,Completed
+88,8,15,30,Power,130.00,Expense,2025-12-08,Electricity,Completed
+89,1,1,1,Ralphs,65.75,Expense,2025-12-06,Groceries,Completed
+90,1,2,2,Water Utility,65.00,Expense,2025-12-05,Water,Completed
+91,1,1,3,Bus Pass,50.00,Expense,2025-12-05,Monthly transit,Completed
+92,1,1,4,Streaming Service,19.99,Expense,2025-12-04,Entertainment,Completed
+93,2,3,6,Sprouts,71.30,Expense,2025-12-06,Organic market,Completed
+94,2,3,7,Rent Payment,1200.00,Expense,2025-12-01,Monthly rent,Completed
+95,2,4,8,Life Insurance,60.00,Expense,2025-12-06,Insurance,Completed
+96,2,4,9,Side Job Income,600.00,Income,2025-12-04,Part-time work,Completed
+97,3,5,10,McDonald's,15.50,Expense,2025-12-06,Fast food,Completed
+98,3,5,11,Mobil Gas,46.00,Expense,2025-12-05,Fuel,Completed
+99,3,6,12,Apple TV+,9.99,Expense,2025-12-04,Streaming,Completed
+100,3,6,13,Overtime Pay,400.00,Income,2025-12-02,Extra hours,Completed
+101,4,7,14,Kroger,105.80,Expense,2025-12-06,Groceries,Completed
+102,4,7,15,T-Mobile Bill,65.00,Expense,2025-12-05,Phone,Completed
+103,4,8,16,CrossFit,60.00,Expense,2025-12-01,Fitness,Completed
+104,4,8,17,Gig Work,700.00,Income,2025-12-04,Side hustle,Completed
+105,5,9,18,Safeway,88.45,Expense,2025-12-06,Groceries,Completed
+106,5,9,19,Mortgage,1500.00,Expense,2025-11-02,Home loan,Completed
+107,5,10,20,BP Gas,51.00,Expense,2025-12-05,Fuel,Completed
+108,5,10,21,Salary,4200.00,Income,2025-09-01,Monthly salary,Completed
+109,6,11,22,H&M,85.40,Expense,2025-12-05,Clothing,Completed
+110,6,11,23,Utilities Water,52.00,Expense,2025-12-06,Water bill,Completed
+111,6,12,24,Garage Parking,25.00,Expense,2025-12-06,Parking,Completed
+112,6,12,25,Interest Payment,90.00,Income,2025-12-05,Savings interest,Completed
+113,7,13,26,FedEx,35.20,Expense,2025-12-04,Shipping supplies,Completed
+114,7,13,27,Building Rent,2500.00,Expense,2025-12-01,Business rent,Completed
+115,7,13,28,Client Billing,2200.00,Income,2025-12-03,Invoice paid,Completed
+116,8,15,29,Whole Foods,92.60,Expense,2025-12-06,Groceries,Completed
+117,8,15,30,Electric Bill,125.00,Expense,2025-12-05,Utilities,Completed
+118,1,1,1,Smart & Final,55.00,Expense,2025-12-03,Groceries,Completed
+119,1,2,2,Cable TV,99.99,Expense,2025-12-02,Entertainment service,Completed
+120,1,1,3,Parking Ticket,55.00,Expense,2025-12-02,Penalty,Completed
+121,1,1,4,Video Game,59.99,Expense,2025-12-01,Entertainment,Completed
+122,2,3,6,Natural Grocers,68.75,Expense,2025-12-03,Groceries,Completed
+123,2,3,7,Rent,1200.00,Expense,2025-11-30,Monthly rent,Completed
+124,2,4,8,Vision Insurance,45.00,Expense,2025-12-03,Insurance,Completed
+125,2,4,9,W2 Income,2800.00,Income,2025-12-01,Salary,Completed
+126,3,5,10,Chipotle,28.50,Expense,2025-12-03,Lunch,Completed
+127,3,5,11,Circle K Gas,44.00,Expense,2025-12-02,Fuel,Completed
+128,3,6,12,Paramount+,14.99,Expense,2025-12-01,Streaming,Completed
+129,3,6,13,Referral Bonus,200.00,Income,2025-11-30,Bonus,Completed
+130,4,7,14,Food Lion,98.65,Expense,2025-12-03,Groceries,Completed
+131,4,7,15,Cricket Bill,60.00,Expense,2025-12-02,Phone,Completed
+132,4,8,16,Orange Theory,55.00,Expense,2025-12-01,Fitness,Completed
+133,4,8,17,Freelance Design,900.00,Income,2025-12-02,Project work,Completed
+134,5,9,18,Sprouts Farmers,82.30,Expense,2025-12-03,Groceries,Completed
+135,5,9,19,Mortgage Payment,1500.00,Expense,2025-10-02,Home loan,Completed
+136,5,10,20,Sunoco Gas,47.50,Expense,2025-12-02,Fuel,Completed
+137,5,10,21,Salary Deposit,4200.00,Income,2025-08-01,Monthly salary,Completed
+138,6,11,22,Forever 21,65.20,Expense,2025-12-02,Clothing,Completed
+139,6,11,23,Water Company,46.00,Expense,2025-12-03,Water utilities,Completed
+140,6,12,24,Paid Lot Parking,30.00,Expense,2025-12-03,Parking,Completed
+141,6,12,25,CD Maturity,500.00,Income,2025-12-02,Savings,Completed
+142,7,13,26,PrintingForLess,42.75,Expense,2025-12-01,Office supplies,Completed
+143,7,13,27,Office Space,2500.00,Expense,2025-11-30,Rent,Completed
+144,7,13,28,Invoice Received,1600.00,Income,2025-12-01,Client payment,Completed
+145,8,15,29,Ralphs Grocery,74.55,Expense,2025-12-03,Groceries,Completed
+146,8,15,30,Gas Company,115.00,Expense,2025-12-02,Utilities,Completed
+147,1,1,1,Costco,115.80,Expense,2025-11-30,Groceries,Completed
+148,1,2,2,Internet Service,79.99,Expense,2025-11-29,ISP,Completed
+149,1,1,3,Car Gas,53.00,Expense,2025-11-29,Fuel,Completed
+150,1,1,4,Book Purchase,25.99,Expense,2025-11-28,Entertainment,Completed
+151,2,3,6,Whole Foods,80.40,Expense,2025-11-30,Groceries,Completed
+152,2,3,7,Rent Payment,1200.00,Expense,2025-11-29,Monthly rent,Completed
+153,2,4,8,Disability Insurance,35.00,Expense,2025-11-30,Insurance,Completed
+154,2,4,9,Paycheck,2800.00,Income,2025-11-29,Salary,Completed
+155,3,5,10,Panera Bread,22.00,Expense,2025-11-30,Lunch,Completed
+156,3,5,11,Shell Gas,49.00,Expense,2025-11-29,Fuel,Completed
+157,3,6,12,Max Subscription,20.00,Expense,2025-11-28,Streaming,Completed
+158,3,6,13,Bonus Check,600.00,Income,2025-11-27,Performance bonus,Completed
+159,4,7,14,Target,120.50,Expense,2025-11-30,Groceries,Completed
+160,4,7,15,Verizon Bill,80.00,Expense,2025-11-29,Phone,Completed
+161,4,8,16,Yoga Studio,40.00,Expense,2025-11-28,Fitness,Completed
+162,4,8,17,Web Design,1100.00,Income,2025-11-28,Freelance,Completed
+163,5,9,18,Trader Joe's,76.20,Expense,2025-11-30,Groceries,Completed
+164,5,9,19,Mortgage,1500.00,Expense,2025-10-30,Home loan,Completed
+165,5,10,20,Texaco Gas,50.50,Expense,2025-11-29,Fuel,Completed
+166,5,10,21,Salary,4200.00,Income,2025-07-01,Monthly salary,Completed
+167,6,11,22,ASOS,95.75,Expense,2025-11-29,Clothing,Completed
+168,6,11,23,Water Dept,49.00,Expense,2025-11-29,Water bill,Completed
+169,6,12,24,Parking Fine,40.00,Expense,2025-11-30,Penalty,Completed
+170,6,12,25,Fund Dividend,150.00,Income,2025-11-28,Investment,Completed
+171,7,13,26,Amazon Office,60.50,Expense,2025-11-28,Supplies,Completed
+172,7,13,27,Commercial Lease,2500.00,Expense,2025-11-29,Rent,Completed
+173,7,13,28,Contract Payment,1700.00,Income,2025-11-27,Client work,Completed
+174,8,15,29,Vons Grocery,81.40,Expense,2025-11-30,Groceries,Completed
+175,8,15,30,Electric Utility,128.00,Expense,2025-11-29,Utilities,Completed
+176,1,1,1,Safeway,62.30,Expense,2025-11-27,Groceries,Completed
+177,1,2,2,Phone Bill,89.99,Expense,2025-11-26,Utilities,Completed
+178,1,1,3,Parking Meter,12.00,Expense,2025-11-26,Transportation,Completed
+179,1,1,4,Board Game,45.00,Expense,2025-11-25,Entertainment,Completed
+180,2,3,6,Trader Joe's,70.55,Expense,2025-11-27,Groceries,Completed
+181,2,3,7,Rent,1200.00,Expense,2025-11-27,Monthly rent,Completed
+182,2,4,8,Term Life,75.00,Expense,2025-11-27,Insurance,Completed
+183,2,4,9,Bi-weekly Pay,1400.00,Income,2025-11-27,Salary,Completed
+184,3,5,10,Subway,18.75,Expense,2025-11-27,Lunch,Completed
+185,3,5,11,BP Fuel,45.50,Expense,2025-11-26,Gas,Completed
+186,3,6,12,Peacock Premium,14.99,Expense,2025-11-25,Streaming,Completed
+187,3,6,13,Sign-On Bonus,1000.00,Income,2025-11-24,New job,Completed
+188,4,7,14,Walmart,102.75,Expense,2025-11-27,Groceries,Completed
+189,4,7,15,Sprint,70.00,Expense,2025-11-26,Phone,Completed
+190,4,8,16,Beachbody,39.99,Expense,2025-11-25,Fitness,Completed
+191,4,8,17,Virtual Tutoring,550.00,Income,2025-11-25,Side job,Completed
+192,5,9,18,Whole Foods,87.65,Expense,2025-11-27,Groceries,Completed
+193,5,9,19,Mortgage Payment,1500.00,Expense,2025-09-30,Home loan,Completed
+194,5,10,20,Chevron,52.00,Expense,2025-11-26,Fuel,Completed
+195,5,10,21,Salary,4200.00,Income,2025-06-01,Monthly salary,Completed
+196,6,11,22,Zara,110.30,Expense,2025-11-26,Clothing,Completed
+197,6,11,23,Water Utility,47.00,Expense,2025-11-26,Water bill,Completed
+198,6,12,24,Valet,18.00,Expense,2025-11-27,Parking,Completed
+199,6,12,25,Stock Dividend,175.00,Income,2025-11-25,Investment income,Completed
+200,7,13,26,UPS Store,38.20,Expense,2025-11-24,Supplies,Completed
+201,7,13,27,Office Rent,2500.00,Expense,2025-11-27,Lease,Completed
+202,7,13,28,Client Invoice,1900.00,Income,2025-11-23,Payment received,Completed
+203,8,15,29,Albertsons,79.30,Expense,2025-11-27,Groceries,Completed
+204,8,15,30,Gas Bill,110.00,Expense,2025-11-26,Utilities,Completed
+205,1,1,1,Fresh Market,68.40,Expense,2025-11-24,Groceries,Completed
+206,1,2,2,Cable Internet,94.99,Expense,2025-11-23,Utilities,Completed
+207,1,1,3,Uber,20.50,Expense,2025-11-23,Transportation,Completed
+208,1,1,4,Spotify Premium,12.99,Expense,2025-11-22,Entertainment,Completed
+209,2,3,6,Sprouts,74.20,Expense,2025-11-24,Groceries,Completed
+210,2,3,7,Rent Payment,1200.00,Expense,2025-11-24,Monthly rent,Completed
+211,2,4,8,Critical Illness,55.00,Expense,2025-11-24,Insurance,Completed
+212,2,4,9,Salary Dep,2800.00,Income,2025-11-23,Paycheck,Completed
+213,3,5,10,Taco Bell,16.00,Expense,2025-11-24,Dinner,Completed
+214,3,5,11,Exxon,46.50,Expense,2025-11-23,Fuel,Completed
+215,3,6,12,Amazon Prime,17.99,Expense,2025-11-22,Streaming,Completed
+216,3,6,13,Holiday Bonus,800.00,Income,2025-11-21,Seasonal bonus,Completed
+217,4,7,14,Costco,125.40,Expense,2025-11-24,Groceries,Completed
+218,4,7,15,T-Mobile,75.00,Expense,2025-11-23,Phone,Completed
+219,4,8,16,Gold's Gym,55.00,Expense,2025-11-22,Fitness,Completed
+220,4,8,17,Freelance Writing,650.00,Income,2025-11-22,Project work,Completed
+221,5,9,18,Kroger,83.55,Expense,2025-11-24,Groceries,Completed
+222,5,9,19,Mortgage,1500.00,Expense,2025-09-24,Home loan,Completed
+223,5,10,20,Mobil,48.75,Expense,2025-11-23,Fuel,Completed
+224,5,10,21,Salary,4200.00,Income,2025-05-01,Monthly salary,Completed
+225,6,11,22,ZARA,105.60,Expense,2025-11-23,Clothing,Completed
+226,6,11,23,City Water,51.00,Expense,2025-11-23,Water bill,Completed
+227,6,12,24,Garage,22.00,Expense,2025-11-24,Parking,Completed
+228,6,12,25,Interest Earned,120.00,Income,2025-11-22,Savings interest,Completed
+229,7,13,26,Vistaprint,47.80,Expense,2025-11-21,Office supplies,Completed
+230,7,13,27,Building Lease,2500.00,Expense,2025-11-24,Rent,Completed
+231,7,13,28,Client Work,2100.00,Income,2025-11-20,Payment received,Completed
+232,8,15,29,Ralphs,77.20,Expense,2025-11-24,Groceries,Completed
+233,8,15,30,Power Bill,120.00,Expense,2025-11-23,Utilities,Completed
+234,1,1,1,Whole Foods,74.60,Expense,2025-11-21,Groceries,Completed
+235,1,2,2,Broadband,84.99,Expense,2025-11-20,Internet,Completed
+236,1,1,3,Lyft,24.00,Expense,2025-11-20,Transportation,Completed
+237,1,1,4,PlayStation Plus,19.99,Expense,2025-11-19,Entertainment,Completed
+238,2,3,6,Natural Grocers,69.45,Expense,2025-11-21,Groceries,Completed
+239,2,3,7,Rent,1200.00,Expense,2025-11-21,Monthly rent,Completed
+240,2,4,8,Accident Insurance,85.00,Expense,2025-11-21,Insurance,Completed
+241,2,4,9,Paycheck,2800.00,Income,2025-11-20,Salary,Completed
+242,3,5,10,KFC,25.50,Expense,2025-11-21,Lunch,Completed
+243,3,5,11,Shell,47.25,Expense,2025-11-20,Fuel,Completed
+244,3,6,12,YouTube Premium,13.99,Expense,2025-11-19,Streaming,Completed
+245,3,6,13,Year End Bonus,1200.00,Income,2025-11-18,Bonus,Completed
+246,4,7,14,Food Lion,108.20,Expense,2025-11-21,Groceries,Completed
+247,4,7,15,AT&T,85.00,Expense,2025-11-20,Phone,Completed
+248,4,8,16,LA Fitness,50.00,Expense,2025-11-19,Fitness,Completed
+249,4,8,17,Content Creation,780.00,Income,2025-11-19,YouTube revenue,Completed
+250,5,9,18,Safeway,86.40,Expense,2025-11-21,Groceries,Completed
+251,5,9,19,Mortgage,1500.00,Expense,2025-08-24,Home loan,Completed
+252,5,10,20,BP,49.50,Expense,2025-11-20,Fuel,Completed
+253,5,10,21,Salary,4200.00,Income,2025-04-01,Monthly salary,Completed
+254,6,11,22,Nordstrom,135.80,Expense,2025-11-20,Clothing,Completed
+255,6,11,23,Water,48.50,Expense,2025-11-20,Water bill,Completed
+256,6,12,24,Parking,16.00,Expense,2025-11-21,Parking,Completed
+257,6,12,25,Dividend,160.00,Income,2025-11-19,Investment,Completed
+258,7,13,26,Office Depot,52.30,Expense,2025-11-18,Supplies,Completed
+259,7,13,27,Commercial Space,2500.00,Expense,2025-11-21,Rent,Completed
+260,7,13,28,Invoice Payment,1800.00,Income,2025-11-17,Client paid,Completed
+261,8,15,29,Vons,80.65,Expense,2025-11-21,Groceries,Completed
+262,8,15,30,Electric,125.00,Expense,2025-11-20,Utilities,Completed
+263,1,1,1,Trader Joe's,71.20,Expense,2025-11-18,Groceries,Completed
+264,1,2,2,DSL Service,69.99,Expense,2025-11-17,Internet,Completed
+265,1,1,3,Taxi,23.50,Expense,2025-11-17,Transportation,Completed
+266,1,1,4,Disney+,13.99,Expense,2025-11-16,Entertainment,Completed
+267,2,3,6,Whole Foods,77.80,Expense,2025-11-18,Groceries,Completed
+268,2,3,7,Rent Payment,1200.00,Expense,2025-11-18,Monthly rent,Completed
+269,2,4,8,Umbrella Insurance,95.00,Expense,2025-11-18,Insurance,Completed
+270,2,4,9,Salary,2800.00,Income,2025-11-17,Paycheck,Completed
+271,3,5,10,Wendys,19.75,Expense,2025-11-18,Lunch,Completed
+272,3,5,11,Chevron,44.00,Expense,2025-11-17,Fuel,Completed
+273,3,6,12,Hulu,14.99,Expense,2025-11-16,Streaming,Completed
+274,3,6,13,Referral Bonus,300.00,Income,2025-11-15,Friend referral,Completed
+275,4,7,14,Kroger,112.60,Expense,2025-11-18,Groceries,Completed
+276,4,7,15,Verizon,80.00,Expense,2025-11-17,Phone,Completed
+277,4,8,16,Equinox,75.00,Expense,2025-11-16,Fitness,Completed
+278,4,8,17,Consulting Fee,920.00,Income,2025-11-16,Client project,Completed
+279,5,9,18,Harris Teeter,81.30,Expense,2025-11-18,Groceries,Completed
+280,5,9,19,Mortgage Payment,1500.00,Expense,2025-08-18,Home loan,Completed
+281,5,10,20,Sunoco,50.25,Expense,2025-11-17,Fuel,Completed
+282,5,10,21,Salary,4200.00,Income,2025-03-01,Monthly salary,Completed
+283,6,11,22,H&M,92.40,Expense,2025-11-17,Clothing,Completed
+284,6,11,23,Water Supply,46.00,Expense,2025-11-17,Water bill,Completed
+285,6,12,24,Valet Parking,19.00,Expense,2025-11-18,Parking,Completed
+286,6,12,25,Bond Coupon,100.00,Income,2025-11-16,Investment income,Completed
+287,7,13,26,Quill Corp,41.50,Expense,2025-11-15,Office supplies,Completed
+288,7,13,27,Office Premises,2500.00,Expense,2025-11-18,Lease,Completed
+289,7,13,28,Project Invoice,1650.00,Income,2025-11-14,Client billing,Completed
+290,8,15,29,Albertsons,75.85,Expense,2025-11-18,Groceries,Completed
+291,8,15,30,Gas Utility,118.00,Expense,2025-11-17,Utilities,Completed
+292,1,1,1,Ralphs,59.50,Expense,2025-11-15,Groceries,Completed
+293,1,2,2,High Speed Net,79.99,Expense,2025-11-14,Internet,Completed
+294,1,1,3,Uber Eats,35.00,Expense,2025-11-14,Food delivery,Completed
+295,1,1,4,Apple Music,10.99,Expense,2025-11-13,Entertainment,Completed
+296,2,3,6,Sprouts Farmers,72.35,Expense,2025-11-15,Groceries,Completed
+297,2,3,7,Rent Payment,1200.00,Expense,2025-11-15,Monthly rent,Completed
+298,2,4,8,Supplemental,30.00,Expense,2025-11-15,Insurance,Completed
+299,2,4,9,Bi-weekly Pay,1400.00,Income,2025-11-14,Paycheck,Completed
+300,3,5,10,Burger King,21.25,Expense,2025-11-15,Dinner,Completed

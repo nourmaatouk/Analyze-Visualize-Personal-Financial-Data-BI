@@ -1,0 +1,31 @@
+categoryId,userId,categoryName,categoryType,color,icon,createdAt
+1,1,Groceries,Expense,#FF6B6B,shopping-cart,2023-01-15
+2,1,Utilities,Expense,#4ECDC4,zap,2023-01-16
+3,1,Transportation,Expense,#45B7D1,car,2023-01-17
+4,1,Entertainment,Expense,#FFA07A,film,2023-01-18
+5,1,Salary,Income,#95E1D3,briefcase,2023-01-19
+6,2,Food,Expense,#F38181,utensils,2023-02-20
+7,2,Rent,Expense,#AA96DA,home,2023-02-21
+8,2,Insurance,Expense,#FCBAD3,shield,2023-02-22
+9,2,Income,Income,#A8D8EA,trending-up,2023-02-23
+10,3,Dining,Expense,#FF9999,fork,2023-03-10
+11,3,Gas,Expense,#FFB366,gauge,2023-03-11
+12,3,Subscriptions,Expense,#99CCFF,package,2023-03-12
+13,3,Bonus,Income,#99FF99,award,2023-03-13
+14,4,Groceries,Expense,#FF6B6B,shopping-cart,2023-04-05
+15,4,Phone Bill,Expense,#4ECDC4,phone,2023-04-06
+16,4,Fitness,Expense,#FFA07A,activity,2023-04-07
+17,4,Freelance,Income,#95E1D3,briefcase,2023-04-08
+18,5,Food,Expense,#F38181,utensils,2023-05-12
+19,5,Mortgage,Expense,#AA96DA,home,2023-05-13
+20,5,Commute,Expense,#FCBAD3,navigation,2023-05-14
+21,5,Salary,Income,#A8D8EA,briefcase,2023-05-15
+22,6,Shopping,Expense,#FF9999,shopping-bag,2023-06-18
+23,6,Water Bill,Expense,#FFB366,droplet,2023-06-19
+24,6,Parking,Expense,#99CCFF,parking,2023-06-20
+25,6,Investment Income,Income,#99FF99,trending-up,2023-06-21
+26,7,Office Supplies,Expense,#FF6B6B,clipboard,2023-07-22
+27,7,Rent,Expense,#4ECDC4,home,2023-07-23
+28,7,Client Reimbursement,Income,#FFA07A,briefcase,2023-07-24
+29,8,Groceries,Expense,#95E1D3,shopping-cart,2023-08-30
+30,8,Electricity,Expense,#F38181,zap,2023-08-31

@@ -1,0 +1,11 @@
+userId,email,username,password,firstName,lastName,createdAt
+1,john.doe@email.com,johndoe,hashed_password_123,John,Doe,2023-01-15
+2,sarah.smith@email.com,sarahsmith,hashed_password_456,Sarah,Smith,2023-02-20
+3,michael.johnson@email.com,mjohnson,hashed_password_789,Michael,Johnson,2023-03-10
+4,emma.williams@email.com,ewilliams,hashed_password_101,Emma,Williams,2023-04-05
+5,david.brown@email.com,dbrown,hashed_password_202,David,Brown,2023-05-12
+6,lisa.davis@email.com,ldavis,hashed_password_303,Lisa,Davis,2023-06-18
+7,james.miller@email.com,jmiller,hashed_password_404,James,Miller,2023-07-22
+8,jennifer.wilson@email.com,jwilson,hashed_password_505,Jennifer,Wilson,2023-08-30
+9,robert.moore@email.com,rmoore,hashed_password_606,Robert,Moore,2023-09-14
+10,mary.taylor@email.com,mtaylor,hashed_password_707,Mary,Taylor,2023-10-25

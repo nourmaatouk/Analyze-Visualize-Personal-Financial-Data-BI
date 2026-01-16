@@ -1,0 +1,21 @@
+accountId,userId,accountName,accountType,balance,currency,createdAt
+1,1,Checking Account,Checking,5000.00,USD,2023-01-15
+2,1,Savings Account,Savings,25000.00,USD,2023-01-16
+3,2,Main Account,Checking,3500.00,USD,2023-02-20
+4,2,Emergency Fund,Savings,15000.00,USD,2023-02-21
+5,3,Primary Checking,Checking,8000.00,USD,2023-03-10
+6,3,Investment Account,Savings,45000.00,USD,2023-03-11
+7,4,Day to Day,Checking,4200.00,USD,2023-04-05
+8,4,Rainy Day Fund,Savings,12000.00,USD,2023-04-06
+9,5,Main Checking,Checking,6500.00,USD,2023-05-12
+10,5,Savings,Savings,35000.00,USD,2023-05-13
+11,6,Personal Checking,Checking,2800.00,USD,2023-06-18
+12,6,Joint Savings,Savings,50000.00,USD,2023-06-19
+13,7,Business Account,Checking,12000.00,USD,2023-07-22
+14,7,Retirement Fund,Savings,85000.00,USD,2023-07-23
+15,8,Primary Account,Checking,5600.00,USD,2023-08-30
+16,8,Holiday Fund,Savings,8000.00,USD,2023-08-31
+17,9,Main Account,Checking,7200.00,USD,2023-09-14
+18,9,College Fund,Savings,22000.00,USD,2023-09-15
+19,10,Everyday Account,Checking,3900.00,USD,2023-10-25
+20,10,Nest Egg,Savings,55000.00,USD,2023-10-26
